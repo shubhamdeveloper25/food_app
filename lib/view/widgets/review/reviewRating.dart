@@ -51,8 +51,8 @@ class ReviewRating extends StatelessWidget {
                               ? reviewProductController
                                           .currentSeletected.value ==
                                       index
-                                  ? Theme.of(context).textTheme.headline1!.color
-                                  : Theme.of(context).textTheme.headline1!.color
+                                  ? Theme.of(context).textTheme.displayLarge!.color
+                                  : Theme.of(context).textTheme.displayLarge!.color
                               : reviewProductController
                                           .currentSeletected.value ==
                                       index

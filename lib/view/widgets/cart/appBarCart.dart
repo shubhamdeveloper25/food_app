@@ -4,12 +4,12 @@ import 'package:get/get.dart';
 
 import '../auth/preferredSizeInAppBar.dart';
 
-class AppBarCart extends StatelessWidget with PreferredSizeWidget {
-  const AppBarCart({
-    Key? key,
-  }) : super(key: key);
+class AppBarCart extends StatelessWidget implements PreferredSizeWidget {
+  const AppBarCart({Key? key}) : super(key: key);
+
   @override
   Size get preferredSize => Size.fromHeight(kToolbarHeight);
+
   @override
   Widget build(BuildContext context) {
     return AppBar(
@@ -18,9 +18,10 @@ class AppBarCart extends StatelessWidget with PreferredSizeWidget {
       title: Text(
         'Your Carts'.tr,
         style: TextStyle(
-            fontSize: 20.sp,
-            color: Theme.of(context).textTheme.headline1!.color,
-            fontWeight: FontWeight.bold),
+          fontSize: 20.sp,
+          color: Theme.of(context).textTheme.displayLarge?.color ?? Colors.black,
+          fontWeight: FontWeight.bold,
+        ),
       ),
       elevation: 0,
     );

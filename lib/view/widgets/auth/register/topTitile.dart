@@ -16,7 +16,7 @@ class TopTitile extends StatelessWidget {
       width: double.infinity,
       padding: EdgeInsets.symmetric(horizontal: 20.w),
       child: TextWithFont().textWithRobotoFont(
-          color:Theme.of(context).textTheme.headline1!.color,
+          color:Theme.of(context).textTheme.displayLarge!.color,
           fontSize: 20.sp,
           text: 'Creat a new account'.tr,
           fontWeight: FontWeight.bold),

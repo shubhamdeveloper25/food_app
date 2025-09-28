@@ -14,7 +14,7 @@ class Description extends StatelessWidget {
     return Padding(
       padding: EdgeInsets.symmetric(horizontal: 20),
       child: TextWithFont().textWithRobotoFont(
-          color: Theme.of(context).textTheme.headline1!.color,
+          color: Theme.of(context).textTheme.displayLarge!.color,
           fontSize: 15.sp,
           text: 'Description'.tr,
           fontWeight: FontWeight.bold),

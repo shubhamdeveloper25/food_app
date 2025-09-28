@@ -11,20 +11,24 @@ class ConnectionManagerController extends GetxController {
 
   final Connectivity _connectivity = Connectivity();
 
-  late StreamSubscription _streamSubscription;
+  late StreamSubscription<List<ConnectivityResult>>_streamSubscription;
 
   @override
   void onInit() {
     super.onInit();
     getConnectivityType();
     _streamSubscription =
-        _connectivity.onConnectivityChanged.listen(_updateState);
+        _connectivity.onConnectivityChanged.listen((List<ConnectivityResult> results) {
+          final result = results.isNotEmpty ? results.first : ConnectivityResult.none;
+          _updateState(result);
+        });
+
   }
 
   Future<void> getConnectivityType() async {
     late ConnectivityResult connectivityResult;
     try {
-      connectivityResult = await (_connectivity.checkConnectivity());
+      connectivityResult = (await (_connectivity.checkConnectivity())) as ConnectivityResult;
     } on PlatformException catch (e) {
       if (kDebugMode) {
         print(e);

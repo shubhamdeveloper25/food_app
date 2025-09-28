@@ -19,7 +19,7 @@ class TopTitile extends StatelessWidget {
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
           TextWithFont().textWithRalewayFont(
-              color:  Theme.of(context).textTheme.headline1!.color!,
+              color:  Theme.of(context).textTheme.displayLarge!.color!,
               fontSize: 28.sp,
               text: 'Login'.tr,
               fontWeight: FontWeight.bold),
@@ -32,7 +32,7 @@ class TopTitile extends StatelessWidget {
               textStyle: TextStyle(
                 fontSize: 19.sp,
                 fontWeight: FontWeight.w300,
-                color: Theme.of(context).textTheme.headline1!.color!,
+                color: Theme.of(context).textTheme.displayLarge!.color!,
               ),
             ),
           ),

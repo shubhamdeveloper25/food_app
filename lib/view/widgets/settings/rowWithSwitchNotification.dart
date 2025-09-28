@@ -25,7 +25,7 @@ class RowWithSwitchNotification extends StatelessWidget {
         text: text,
         fontSize: 14.sp,
         fontWeight: FontWeight.normal,
-        color: Theme.of(context).textTheme.headline1!.color,
+        color: Theme.of(context).textTheme.displayLarge!.color,
       ),
       trailing: SizedBox(
         width: 50,

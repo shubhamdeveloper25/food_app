@@ -18,7 +18,7 @@ class OrderDetails extends StatelessWidget {
         children: [
           TextWithFont().textWithRalewayFont(
               color:
-                 Theme.of(context).textTheme.headline1!.color!.withOpacity(.8),
+                 Theme.of(context).textTheme.displayLarge!.color!.withOpacity(.8),
               fontSize: 16.sp,
               text: "Order Details ",
               fontWeight: FontWeight.w500),

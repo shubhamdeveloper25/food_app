@@ -23,7 +23,7 @@ class CustomCard extends StatelessWidget {
             Colors.black,
             name: 'Shipping'.tr,
             price: '5\$',
-            color: Theme.of(context).textTheme.headline1!.color!,
+            color: Theme.of(context).textTheme.displayLarge!.color!,
           ),
           MySeparator(color: Colors.grey),
           CustomRow(

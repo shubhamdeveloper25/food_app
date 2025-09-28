@@ -21,7 +21,7 @@ class NotificatonScreen extends StatelessWidget {
         ),
         title: Text(
           'Notificaton',
-          style: TextStyle(color: Theme.of(context).textTheme.headline1!.color),
+          style: TextStyle(color: Theme.of(context).textTheme.displayLarge!.color),
         ),
       ),
       body: Padding(
@@ -49,7 +49,7 @@ class NotificatonScreen extends StatelessWidget {
                       children: [
                         TextWithFont().textWithRalewayFont(
                             color:
-                                Theme.of(context).textTheme.headline1!.color!,
+                                Theme.of(context).textTheme.displayLarge!.color!,
                             fontSize: 16.sp,
                             text: 'Lorem Ipsum',
                             fontWeight: FontWeight.bold),
@@ -58,7 +58,7 @@ class NotificatonScreen extends StatelessWidget {
                         ),
                         TextWithFont().textWithRalewayFont(
                             color:
-                                Theme.of(context).textTheme.headline1!.color!,
+                                Theme.of(context).textTheme.displayLarge!.color!,
                             fontSize: 14.sp,
                             text: 'simply dummy text of the printing',
                             fontWeight: FontWeight.w500),
@@ -70,7 +70,7 @@ class NotificatonScreen extends StatelessWidget {
                             TextWithFont().textWithRalewayFont(
                                 color: Theme.of(context)
                                     .textTheme
-                                    .headline1!
+                                    .displayLarge!
                                     .color!
                                     .withOpacity(.6),
                                 fontSize: 14.sp,
@@ -82,7 +82,7 @@ class NotificatonScreen extends StatelessWidget {
                             TextWithFont().textWithRalewayFont(
                                 color: Theme.of(context)
                                     .textTheme
-                                    .headline1!
+                                    .displayLarge!
                                     .color!
                                     .withOpacity(.6),
                                 fontSize: 14.sp,

@@ -29,7 +29,7 @@ class UpdatePassword extends StatelessWidget {
           text: 'Change Password'.tr,
           fontSize: 22.sp,
           fontWeight: FontWeight.w500,
-          color: Theme.of(context).textTheme.headline1!.color!.withOpacity(.6),
+          color: Theme.of(context).textTheme.displayLarge!.color!.withOpacity(.6),
         ),
         elevation: 0,
       ),
@@ -55,7 +55,7 @@ class UpdatePassword extends StatelessWidget {
                     fontWeight: FontWeight.w500,
                     color: Theme.of(context)
                         .textTheme
-                        .headline1!
+                        .displayLarge!
                         .color!
                         .withOpacity(.4),
                     textAlign: TextAlign.center),

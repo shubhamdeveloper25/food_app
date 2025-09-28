@@ -37,7 +37,7 @@ class CostomColumn extends StatelessWidget {
             height: 15.h,
           ),
           TextWithFont().textWithRobotoFont(
-              color:  Theme.of(context).textTheme.headline1!.color,
+              color:  Theme.of(context).textTheme.displayLarge!.color,
               fontSize: 12.sp,
               fontWeight: FontWeight.normal,
               text: text),

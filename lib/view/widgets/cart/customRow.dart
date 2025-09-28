@@ -23,7 +23,7 @@ class CustomRow extends StatelessWidget {
         children: [
           Text(
             name,
-            style: TextStyle(fontSize: 18, fontWeight: fontWeight,color:  Theme.of(context).textTheme.headline1!.color!,),
+            style: TextStyle(fontSize: 18, fontWeight: fontWeight,color:  Theme.of(context).textTheme.displayLarge!.color!,),
           ),
           Text(
             price,

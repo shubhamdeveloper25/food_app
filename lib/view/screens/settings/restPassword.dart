@@ -18,7 +18,7 @@ class RestPasswordScreen extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-        backgroundColor: context.theme.backgroundColor,
+        backgroundColor: context.theme.colorScheme.background,
       appBar: AppBar(
         elevation: 0,
         backgroundColor:  context.theme.appBarTheme.backgroundColor,

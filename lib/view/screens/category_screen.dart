@@ -26,7 +26,7 @@ class CategoryScreen extends GetView<ResturantController> {
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
               TextWithFont().textWithRalewayFont(
-                  color: Theme.of(context).textTheme.headline1!.color!,
+                  color: Theme.of(context).textTheme.displayLarge!.color!,
                   fontSize: 20.sp,
                   text: 'Category'.tr,
                   fontWeight: FontWeight.w600),

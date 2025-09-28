@@ -16,9 +16,9 @@ class ShowOrderDit extends StatelessWidget {
           Row(
             mainAxisAlignment: MainAxisAlignment.spaceBetween,
             children:  [
-              Text("Sub Total",style: TextStyle(color: Theme.of(context).textTheme.headline1!.color!.withOpacity(.6))),
+              Text("Sub Total",style: TextStyle(color: Theme.of(context).textTheme.displayLarge!.color!.withOpacity(.6))),
               Text(
-                "\$68",style: TextStyle(color: Theme.of(context).textTheme.headline1!.color!)
+                "\$68",style: TextStyle(color: Theme.of(context).textTheme.displayLarge!.color!)
               )
             ],
           ),
@@ -28,9 +28,9 @@ class ShowOrderDit extends StatelessWidget {
           Row(
             mainAxisAlignment: MainAxisAlignment.spaceBetween,
             children:  [
-              Text("Delivery Cost",style: TextStyle(color: Theme.of(context).textTheme.headline1!.color!.withOpacity(.6))),
+              Text("Delivery Cost",style: TextStyle(color: Theme.of(context).textTheme.displayLarge!.color!.withOpacity(.6))),
               Text(
-                "\$2",style: TextStyle(color: Theme.of(context).textTheme.headline1!.color!)
+                "\$2",style: TextStyle(color: Theme.of(context).textTheme.displayLarge!.color!)
               )
             ],
           ),
@@ -42,9 +42,9 @@ class ShowOrderDit extends StatelessWidget {
           Row(
             mainAxisAlignment: MainAxisAlignment.spaceBetween,
             children:  [
-              Text("Total",style: TextStyle(color: Theme.of(context).textTheme.headline1!.color!.withOpacity(.6))),
+              Text("Total",style: TextStyle(color: Theme.of(context).textTheme.displayLarge!.color!.withOpacity(.6))),
               Text(
-                "\$66",style: TextStyle(color: Theme.of(context).textTheme.headline1!.color!)
+                "\$66",style: TextStyle(color: Theme.of(context).textTheme.displayLarge!.color!)
               )
             ],
           ),

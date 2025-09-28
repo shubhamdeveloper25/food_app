@@ -114,7 +114,7 @@ class OfferScreen extends StatelessWidget {
                                                 .offerList[index].title!,
                                             fontSize: 16.sp,
                                             fontWeight: FontWeight.bold,
-                                            color: Theme.of(context).textTheme.headline1!.color
+                                            color: Theme.of(context).textTheme.displayLarge!.color
                                           ),
                                           TextWithFont().textWithRobotoFont(
                                             text: offerController
@@ -122,7 +122,7 @@ class OfferScreen extends StatelessWidget {
                                                 .substring(0, 10),
                                             fontSize: 14.sp,
                                             fontWeight: FontWeight.w400,
-                                         color:   Theme.of(context).textTheme.headline1!.color!.withOpacity(.5)
+                                         color:   Theme.of(context).textTheme.displayLarge!.color!.withOpacity(.5)
                                           ),
                                         ],
                                       ),
@@ -140,7 +140,7 @@ class OfferScreen extends StatelessWidget {
                                               .toString(),
                                           fontSize: 14.sp,
                                           fontWeight: FontWeight.w400,
-                                          color: Theme.of(context).textTheme.headline1!.color!.withOpacity(.5)
+                                          color: Theme.of(context).textTheme.displayLarge!.color!.withOpacity(.5)
                                         ),
                                       ],
                                     ),

@@ -1,5 +1,5 @@
 import 'package:ecommerce_app/view/widgets/search/listTileCard.dart';
-import 'package:flutter/material.dart';
+import 'package:flutter/material.dart' hide SearchController;
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:get/get.dart';
 
@@ -70,7 +70,7 @@ class SearchForMeal extends StatelessWidget {
                                     '${searchController.searchProductsList[index].calories}',
                                     style: TextStyle(
                                       fontSize: 12,
-                                    color:  Theme.of(context).textTheme.headline1!.color!.withOpacity(.5)
+                                    color:  Theme.of(context).textTheme.displayLarge!.color!.withOpacity(.5)
                                     ),
                                   ),
                                 ],

@@ -58,7 +58,7 @@ class LeadingListTile extends StatelessWidget {
                             style: TextStyle(
                               fontSize: 20,
                               color:
-                                  Theme.of(context).textTheme.headline1!.color,
+                                  Theme.of(context).textTheme.displayLarge!.color,
                             ),
                           ),
                         ),
@@ -86,7 +86,7 @@ class LeadingListTile extends StatelessWidget {
                             style: TextStyle(
                               fontSize: 12,
                               color:
-                                  Theme.of(context).textTheme.headline1!.color,
+                                  Theme.of(context).textTheme.displayLarge!.color,
                             ),
                           ),
                         ),
@@ -116,7 +116,7 @@ class LeadingListTile extends StatelessWidget {
                             style: TextStyle(
                               fontSize: 12,
                               color:
-                                  Theme.of(context).textTheme.headline1!.color,
+                                  Theme.of(context).textTheme.displayLarge!.color,
                             )),
                       ],
                     ),

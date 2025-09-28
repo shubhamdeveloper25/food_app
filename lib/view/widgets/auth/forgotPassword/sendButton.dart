@@ -10,35 +10,33 @@ class SendButton extends StatelessWidget {
     this.icon,
     this.press,
   }) : super(key: key);
+
   final String? icon;
-  final Function? press;
+  final VoidCallback? press;
 
   @override
   Widget build(BuildContext context) {
     return SizedBox(
       width: double.infinity,
-      height: 50,
+      height: 50.h,
       child: ElevatedButton(
         style: ElevatedButton.styleFrom(
           shadowColor: Colors.white,
           side: BorderSide.none,
-          primary: context.theme.buttonColor,
-          minimumSize: Size(337.w, 40),
+          backgroundColor: Theme.of(context).colorScheme.primary, // <-- FIXED
+          minimumSize: Size(337.w, 40.h),
           shape: RoundedRectangleBorder(
-            borderRadius: BorderRadius.circular(30), // <-- Radius
+            borderRadius: BorderRadius.circular(30.r),
           ),
         ),
-        onPressed: press as void Function()?,
-        child: Text(icon!),
+        onPressed: press,
+        child: Text(
+          icon ?? "",
+          style: TextStyle(
+            color: Theme.of(context).colorScheme.onPrimary, // text color on button
+          ),
+        ),
       ),
     );
   }
 }
-
- 
-        //                   emailController.text.isEmpty
-          // ? controller.validaterFalse()
-          // : controller.validaterTrue();
-          // Get.toNamed(Routes.sendOTPScreen);
-    
-    

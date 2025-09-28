@@ -18,7 +18,7 @@ class RangeSliderFiltter extends StatelessWidget {
               mainAxisAlignment: MainAxisAlignment.spaceBetween,
               children: [
                 TextWithFont().textWithRalewayFont(
-                    color: Theme.of(context).textTheme.headline1!.color!,
+                    color: Theme.of(context).textTheme.displayLarge!.color!,
                     fontSize: 20.sp,
                     text: 'Price Range',
                     fontWeight: FontWeight.bold),

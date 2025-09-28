@@ -36,7 +36,7 @@ class SplashScreen extends StatelessWidget {
                 width: double.infinity,
               ),
               TextWithFont().textWithRalewayFont(
-                  color:Theme.of(context).textTheme.headline1!.color!,
+                  color:Theme.of(context).textTheme.displayLarge!.color!,
                   fontSize: 35.sp,
                   text: "Foodi",
                   fontWeight: FontWeight.bold),
@@ -48,7 +48,7 @@ class SplashScreen extends StatelessWidget {
                 'Beautiful eCommerce app for \n resturant'.tr,
                 style: GoogleFonts.nunitoSans(
                   textStyle:
-                      TextStyle(fontSize: 18.sp, fontWeight: FontWeight.w300,color: Theme.of(context).textTheme.headline1!.color!,),
+                      TextStyle(fontSize: 18.sp, fontWeight: FontWeight.w300,color: Theme.of(context).textTheme.displayLarge!.color!,),
                 ),
                 textAlign: TextAlign.center,
               ),

@@ -60,12 +60,12 @@ class CardRev extends StatelessWidget {
                   children: [
                     data.user != null
                         ? TextWithFont().textWithRobotoFont(
-                            color: Theme.of(context).textTheme.headline1!.color,
+                            color: Theme.of(context).textTheme.displayLarge!.color,
                             fontSize: 18.sp,
                             fontWeight: FontWeight.normal,
                             text: data.user!.name!)
                         : TextWithFont().textWithRobotoFont(
-                            color: Theme.of(context).textTheme.headline1!.color,
+                            color: Theme.of(context).textTheme.displayLarge!.color,
                             fontSize: 18.sp,
                             fontWeight: FontWeight.normal,
                             text: 'unknown'),
@@ -100,7 +100,7 @@ class CardRev extends StatelessWidget {
                       fontWeight: FontWeight.w400,
                       color: Theme.of(context)
                           .textTheme
-                          .headline1!
+                          .displayLarge!
                           .color!
                           .withOpacity(.6)),
                 ),
@@ -113,7 +113,7 @@ class CardRev extends StatelessWidget {
             Padding(
               padding: const EdgeInsets.symmetric(horizontal: 20.0),
               child: TextWithFont().textWithRalewayFont(
-                  color: Theme.of(context).textTheme.headline1!.color!,
+                  color: Theme.of(context).textTheme.displayLarge!.color!,
                   fontSize: 16.sp,
                   text: data.createdAt!.substring(0, 10),
                   fontWeight: FontWeight.w500),

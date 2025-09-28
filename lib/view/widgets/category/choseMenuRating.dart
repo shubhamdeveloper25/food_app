@@ -27,7 +27,7 @@ class ChoseMenuRating extends StatelessWidget {
                   decoration: BoxDecoration(
                     color: fodeController.currentSeletectedRating.value == index
                         ? mainColor
-                        : Theme.of(context).textTheme.headline3!.color,
+                        : Theme.of(context).textTheme.displaySmall!.color,
                     borderRadius: BorderRadius.circular(15),
                     border: Border.all(
                       color: mainColor.withOpacity(0.4),
@@ -46,7 +46,7 @@ class ChoseMenuRating extends StatelessWidget {
                                     ? Colors.white
                                     : Theme.of(context)
                                         .textTheme
-                                        .headline1!
+                                        .displayLarge!
                                         .color!
                                         .withOpacity(.3),
                             fontWeight: FontWeight.bold,

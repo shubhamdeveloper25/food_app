@@ -35,7 +35,7 @@ Future<dynamic> ShowModalBottomSheetCardbay(BuildContext context) {
                   // ignore: prefer_const_literals_to_create_immutables
                   children: [
                     TextWithFont().textWithRalewayFont(
-                        color:Theme.of(context).textTheme.headline1!.color!.withOpacity(.5),
+                        color:Theme.of(context).textTheme.displayLarge!.color!.withOpacity(.5),
                         fontSize: 16.sp,
                         text: "Add Credit/Debit Card",
                         fontWeight: FontWeight.w500),

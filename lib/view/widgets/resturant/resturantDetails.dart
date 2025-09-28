@@ -21,7 +21,7 @@ class ResturantDetails extends StatelessWidget {
         Row(
           children: [
             TextWithFont().textWithRalewayFont(
-                color: Theme.of(context).textTheme.headline1!.color!,
+                color: Theme.of(context).textTheme.displayLarge!.color!,
                 fontSize: 20.sp,
                 text: restaurantData.name!,
                 fontWeight: FontWeight.bold),
@@ -47,7 +47,7 @@ class ResturantDetails extends StatelessWidget {
               height: 20.h,
             ),
             TextWithFont().textWithRalewayFont(
-                color:  Theme.of(context).textTheme.headline1!.color!.withOpacity(.5),
+                color:  Theme.of(context).textTheme.displayLarge!.color!.withOpacity(.5),
                 fontSize: 16.sp,
                 text: restaurantData.address!,
                 fontWeight: FontWeight.w500),
@@ -62,7 +62,7 @@ class ResturantDetails extends StatelessWidget {
               width: 5.w,
             ),
             TextWithFont().textWithRalewayFont(
-                color: Theme.of(context).textTheme.headline1!.color!.withOpacity(.5),
+                color: Theme.of(context).textTheme.displayLarge!.color!.withOpacity(.5),
                 fontSize: 16.sp,
                 text: restaurantData.rating.toString(),
                 fontWeight: FontWeight.w500),
@@ -80,7 +80,7 @@ class ResturantDetails extends StatelessWidget {
               width: 16.w,
             ),
             TextWithFont().textWithRalewayFont(
-                color: Theme.of(context).textTheme.headline1!.color!.withOpacity(.5),
+                color: Theme.of(context).textTheme.displayLarge!.color!.withOpacity(.5),
                 fontSize: 16.sp,
                 text: '${restaurantData.numRating}+Rating',
                 fontWeight: FontWeight.w500),

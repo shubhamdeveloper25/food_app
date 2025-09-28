@@ -1,60 +1,54 @@
 name: ecommerce_app
 description: A new Flutter project.
 
-
-publish_to: 'none' 
-
+publish_to: 'none'
 
 version: 1.0.0+1
 
 environment:
-  sdk: ">=2.17.0 <3.0.0"
-
+  sdk: ">=3.3.0 <4.0.0"
 
 dependencies:
   flutter:
     sdk: flutter
 
-  cupertino_icons: ^1.0.2
+  cupertino_icons: ^1.0.8
   get: ^4.6.5
-  google_fonts: ^3.0.1
-  shared_preferences: ^2.0.15
+#  archive: ^3.4.3
+  google_fonts: ^6.2.1
+  shared_preferences: ^2.2.2
   flutter_screenutil: ^5.5.3+2
-  flutter_svg: ^1.1.1+1
-  pin_code_fields: ^7.4.0
-  dio: ^4.0.6
-  persistent_bottom_nav_bar: ^4.0.2
+  flutter_svg: ^2.0.9
+  pin_code_fields: ^8.0.1
+  dio: ^5.7.0
+  persistent_bottom_nav_bar: ^5.0.2
   flutter_rating_bar: ^4.0.1
   flutter_switch: ^0.3.2
-  clip_shadow:
+  clip_shadowx: ^0.0.1
   readmore: ^2.2.0
-  flutter_native_splash: ^2.2.6
-  cached_network_image: ^3.2.1
-  image_picker: ^0.8.5+3
+  flutter_native_splash: ^2.4.1
+  cached_network_image: ^3.4.1
+  image_picker: ^1.1.2
   dartz: ^0.10.1
-  connectivity_plus: 
-  lottie: ^1.4.1
-  permission_handler:
-  google_maps_flutter:
-  geolocator: 
-  geocoding: ^2.0.4
+  connectivity_plus: ^6.0.3
+  lottie: ^3.1.2
+  permission_handler: ^11.3.1
+  google_maps_flutter: ^2.9.0
+  geolocator: ^12.0.0
+  geocoding: ^2.2.2
+  flutter_plugin_android_lifecycle: ^2.0.17
 
 dev_dependencies:
   flutter_test:
     sdk: flutter
+  flutter_lints: ^3.0.0
 
 flutter_native_splash:
   image: assets/splash/splash.png
   color: "ffffff"
   android_disable_fullscreen: true
-  # fullscreen: true
-  
-  flutter_lints: ^2.0.0
-
 
 flutter:
-
-
   uses-material-design: true
 
   assets:
@@ -62,18 +56,3 @@ flutter:
     - assets/onboarding/
     - assets/icons/
     - assets/lottie/
-  #   - images/a_dot_ham.jpeg
-
-  
-  # fonts:
-  #   - family: Schyler
-  #     fonts:
-  #       - asset: fonts/Schyler-Regular.ttf
-  #       - asset: fonts/Schyler-Italic.ttf
-  #         style: italic
-  #   - family: Trajan Pro
-  #     fonts:
-  #       - asset: fonts/TrajanPro.ttf
-  #       - asset: fonts/TrajanPro_Bold.ttf
-  #         weight: 700
-

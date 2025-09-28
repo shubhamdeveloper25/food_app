@@ -19,7 +19,7 @@ class MyOrdersScreen extends StatelessWidget {
           backgroundColor:Get.isDarkMode? Theme.of(context).scaffoldBackgroundColor:Colors.white,
           title:  Text(
             'Order',
-            style: TextStyle(color: Theme.of(context).textTheme.headline1!.color),
+            style: TextStyle(color: Theme.of(context).textTheme.displayLarge!.color),
           ),
           elevation: 1,
           centerTitle: true,

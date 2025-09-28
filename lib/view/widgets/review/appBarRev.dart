@@ -4,12 +4,12 @@ import 'package:get/get.dart';
 
 import '../textWithFont.dart';
 
-class AppBarRev extends StatelessWidget with PreferredSizeWidget {
-  const AppBarRev({
-    Key? key,
-  }) : super(key: key);
+class AppBarRev extends StatelessWidget implements PreferredSizeWidget {
+  const AppBarRev({Key? key}) : super(key: key);
+
   @override
   Size get preferredSize => Size.fromHeight(kToolbarHeight);
+
   @override
   Widget build(BuildContext context) {
     return AppBar(
@@ -17,15 +17,17 @@ class AppBarRev extends StatelessWidget with PreferredSizeWidget {
       backgroundColor: Colors.transparent,
       elevation: 0,
       title: TextWithFont().textWithRobotoFont(
-          color: Theme.of(context).textTheme.headline1!.color,
-          fontSize: 20.sp,
-          text: 'Review',
-          fontWeight: FontWeight.bold),
+        color: Theme.of(context).textTheme.displayLarge!.color,
+        fontSize: 20.sp,
+        text: 'Review',
+        fontWeight: FontWeight.bold,
+      ),
       leading: IconButton(
         onPressed: () => Get.back(),
         icon: Icon(
           Icons.arrow_back_ios,
-          size: 20,
+          size: 20.sp,
+          color: Theme.of(context).iconTheme.color ?? Colors.black,
         ),
       ),
     );

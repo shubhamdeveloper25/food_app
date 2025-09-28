@@ -98,13 +98,13 @@ class SettingsScreen extends StatelessWidget {
                             child: Icon(
                               Icons.logout_outlined,
                               color:
-                                  Theme.of(context).textTheme.headline1!.color,
+                                  Theme.of(context).textTheme.displayLarge!.color,
                             )),
                         title: TextWithFont().textWithRobotoFont(
                           text: 'Logout'.tr,
                           fontSize: 14.sp,
                           fontWeight: FontWeight.normal,
-                          color: Theme.of(context).textTheme.headline1!.color,
+                          color: Theme.of(context).textTheme.displayLarge!.color,
                         ),
                       ),
                     ),

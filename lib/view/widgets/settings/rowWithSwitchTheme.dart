@@ -24,13 +24,13 @@ class RowWithSwitchTheme extends StatelessWidget {
   Widget build(BuildContext context) {
     return Obx(
       () => ListTile(
-        leading:  Icon(icon,  color:Theme.of(context).textTheme.headline1!.color,),
+        leading:  Icon(icon,  color:Theme.of(context).textTheme.displayLarge!.color,),
          
         title:  TextWithFont().textWithRobotoFont(
             text: text,
             fontSize: 14.sp,
             fontWeight: FontWeight.normal,
-            color: Theme.of(context).textTheme.headline1!.color,
+            color: Theme.of(context).textTheme.displayLarge!.color,
           ),
      
        trailing:   SizedBox(

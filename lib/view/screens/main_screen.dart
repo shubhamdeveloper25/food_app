@@ -1,40 +1,40 @@
-import 'package:ecommerce_app/logic/controllers/auth_controllers.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:get/get.dart';
+import 'package:get/get_core/src/get_main.dart';
 import 'package:lottie/lottie.dart';
-import 'package:persistent_bottom_nav_bar/persistent-tab-view.dart';
+import 'package:persistent_bottom_nav_bar/persistent_tab_view.dart';
 
 import '../../locale/locale.dart';
-
+import '../../logic/controllers/auth_controllers.dart';
 import '../../logic/controllers/category_controller.dart';
 import '../../logic/controllers/connection_manager_controller.dart';
 import '../../logic/controllers/main_controller.dart';
-
 import '../../utils/theme.dart';
 
 class MainScreen extends StatelessWidget {
   MainScreen({Key? key}) : super(key: key);
+
   final ConnectionManagerController _controller =
       Get.find<ConnectionManagerController>();
   final controller = Get.find<MyLocaleController>();
-
   final mainController = Get.find<MainController>();
   final categoryController = Get.find<CategoryController>();
   final authController = Get.find<AuthController>();
 
   @override
   Widget build(BuildContext context) {
-    // HomeServices.viewHomeRestaurants;
-// context.theme.appBarTheme
-
     SystemChrome.setSystemUIOverlayStyle(
       SystemUiOverlayStyle(
-          systemNavigationBarColor:
-              Theme.of(context).bottomNavigationBarTheme.backgroundColor!,
-          statusBarColor: Theme.of(context).textTheme.headline2!.color),
+        systemNavigationBarColor:
+            Theme.of(context).bottomNavigationBarTheme.backgroundColor ??
+                Colors.white,
+        statusBarColor: Theme.of(context).textTheme.displayMedium?.color ??
+            Colors.transparent,
+      ),
     );
+
     return SafeArea(
       child: Obx(
         () {
@@ -45,8 +45,9 @@ class MainScreen extends StatelessWidget {
                     controller: mainController.controller.value,
                     screens: mainController.tabs,
                     backgroundColor: Theme.of(context)
-                        .bottomNavigationBarTheme
-                        .backgroundColor!,
+                            .bottomNavigationBarTheme
+                            .backgroundColor ??
+                        Theme.of(context).colorScheme.background,
                     items: mainController.navBarsItems(),
                     confineInSafeArea: true,
                     handleAndroidBackButtonPress: true,
@@ -56,8 +57,9 @@ class MainScreen extends StatelessWidget {
                     decoration: NavBarDecoration(
                       borderRadius: BorderRadius.circular(20.0),
                       colorBehindNavBar: Theme.of(context)
-                          .bottomNavigationBarTheme
-                          .backgroundColor!,
+                              .bottomNavigationBarTheme
+                              .backgroundColor ??
+                          Theme.of(context).colorScheme.background,
                     ),
                     popAllScreensOnTapOfSelectedTab: true,
                     popActionScreens: PopActionScreensType.all,
@@ -74,10 +76,12 @@ class MainScreen extends StatelessWidget {
                   ),
                 )
               : Scaffold(
-                
                   body: Center(
-                    child: Lottie.asset('assets/lottie/no_connection.json',
-                        width: 250.w, height: 250.h),
+                    child: Lottie.asset(
+                      'assets/lottie/no_connection.json',
+                      width: 250.w,
+                      height: 250.h,
+                    ),
                   ),
                 );
         },

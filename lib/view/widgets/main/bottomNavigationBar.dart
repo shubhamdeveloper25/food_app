@@ -1,10 +1,13 @@
+// ✅ Correct import
 import 'package:flutter/material.dart';
-import 'package:get/get.dart';
-import 'package:persistent_bottom_nav_bar/persistent-tab-view.dart';
+import 'package:get/get_state_manager/src/simple/get_view.dart';
+import 'package:persistent_bottom_nav_bar/persistent_tab_view.dart';
 
 import '../../../logic/controllers/main_controller.dart';
 
 class BottomNavigationBarMain extends GetView<MainController> {
+  const BottomNavigationBarMain({Key? key}) : super(key: key);
+
   @override
   Widget build(BuildContext context) {
     return PersistentTabView(
@@ -13,14 +16,18 @@ class BottomNavigationBarMain extends GetView<MainController> {
       screens: controller.tabs,
       items: controller.navBarsItems(),
       confineInSafeArea: true,
-      backgroundColor: Colors.white,
+      backgroundColor:
+          Theme.of(context).bottomNavigationBarTheme.backgroundColor ??
+              Theme.of(context).colorScheme.background,
       handleAndroidBackButtonPress: true,
       resizeToAvoidBottomInset: true,
       stateManagement: true,
       hideNavigationBarWhenKeyboardShows: true,
       decoration: NavBarDecoration(
         borderRadius: BorderRadius.circular(20.0),
-        colorBehindNavBar: Colors.white,
+        colorBehindNavBar:
+            Theme.of(context).bottomNavigationBarTheme.backgroundColor ??
+                Theme.of(context).colorScheme.background,
       ),
       popAllScreensOnTapOfSelectedTab: true,
       popActionScreens: PopActionScreensType.all,

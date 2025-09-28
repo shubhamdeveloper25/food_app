@@ -35,7 +35,7 @@ class OnBoardingColumn extends StatelessWidget {
                 textStyle: TextStyle(
                     fontSize: 15.sp,
                     fontWeight: FontWeight.w300,
-                    color: Theme.of(context).textTheme.headline1!.color),
+                    color: Theme.of(context).textTheme.displayLarge!.color),
               ),
             ),
             InkWell(

@@ -6,12 +6,12 @@ import '../../../../utils/theme.dart';
 import '../../textWithFont.dart';
 import '../preferredSizeInAppBar.dart';
 
-class AppBarForgot extends StatelessWidget with PreferredSizeWidget {
-  const AppBarForgot({
-    Key? key,
-  }) : super(key: key);
+class AppBarForgot extends StatelessWidget implements PreferredSizeWidget {
+  const AppBarForgot({Key? key}) : super(key: key);
+
   @override
   Size get preferredSize => Size.fromHeight(kToolbarHeight);
+
   @override
   Widget build(BuildContext context) {
     return AppBar(

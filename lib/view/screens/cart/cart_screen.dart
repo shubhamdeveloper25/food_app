@@ -28,7 +28,7 @@ class CartScreen extends StatelessWidget {
                   fontSize: 20,
                   color: Theme.of(context)
                       .textTheme
-                      .headline1!
+                      .displayLarge!
                       .color!
                       .withOpacity(.5),
                 ),
@@ -60,7 +60,7 @@ class CartScreen extends StatelessWidget {
                                 fontSize: 20,
                                 color: Theme.of(context)
                                     .textTheme
-                                    .headline1!
+                                    .displayLarge!
                                     .color!
                                     .withOpacity(.5),
                               ),

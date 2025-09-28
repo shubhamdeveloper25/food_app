@@ -14,7 +14,7 @@ class MealCard extends StatelessWidget {
       width: 160,
       decoration: BoxDecoration(
           borderRadius: BorderRadius.circular(10),
-          color: Theme.of(context).textTheme.headline4!.color,
+          color: Theme.of(context).textTheme.headlineMedium!.color,
           boxShadow: const [
             BoxShadow(
               offset: Offset(0, 2),
@@ -47,7 +47,7 @@ class MealCard extends StatelessWidget {
                   fontSize: 16.sp,
                   fontWeight: FontWeight.bold,
                   text: '${homeProdectData.name}',
-                  color: Theme.of(context).textTheme.headline1!.color!,
+                  color: Theme.of(context).textTheme.displayLarge!.color!,
                 ),
                 const SizedBox(
                   height: 5,
@@ -58,7 +58,7 @@ class MealCard extends StatelessWidget {
                     TextWithFont().textWithRalewayFont(
                         color: Theme.of(context)
                             .textTheme
-                            .headline1!
+                            .displayLarge!
                             .color!
                             .withOpacity(.5),
                         fontSize: 16.sp,

@@ -4,13 +4,12 @@ import 'package:get/get.dart';
 
 import '../../../utils/theme.dart';
 
-class SearchAppBar extends StatelessWidget with PreferredSizeWidget {
-  const SearchAppBar({
-    Key? key,
-  }) : super(key: key);
+class SearchAppBar extends StatelessWidget implements PreferredSizeWidget {
+  const SearchAppBar({Key? key}) : super(key: key);
 
   @override
   Size get preferredSize => Size.fromHeight(kToolbarHeight);
+
   @override
   Widget build(BuildContext context) {
     return AppBar(
@@ -19,11 +18,12 @@ class SearchAppBar extends StatelessWidget with PreferredSizeWidget {
         onTap: () => Get.back(),
         child: Icon(
           Icons.arrow_back_ios,
-          color: Get.isDarkMode ? Colors.white : Colors.black,
-          size: 20,
+          color: Get.isDarkMode
+              ? Colors.white
+              : Theme.of(context).iconTheme.color ?? Colors.black,
+          size: 20.sp,
         ),
       ),
-  
     );
   }
 }

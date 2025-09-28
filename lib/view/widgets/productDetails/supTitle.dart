@@ -20,7 +20,7 @@ final String cal;
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
           TextWithFont().textWithRalewayFont(
-              color: Theme.of(context).textTheme.headline1!.color!,
+              color: Theme.of(context).textTheme.displayLarge!.color!,
               fontSize: 12.sp,
               text: supTitle,
               fontWeight: FontWeight.w500),
@@ -44,7 +44,7 @@ final String cal;
                   children: [
                     Image.asset('assets/fir.png'),
                     TextWithFont().textWithRalewayFont(
-                        color: Theme.of(context).textTheme.headline1!.color!,
+                        color: Theme.of(context).textTheme.displayLarge!.color!,
                         fontSize: 14.sp,
                         text: '$cal Kcal',
                         fontWeight: FontWeight.w600),

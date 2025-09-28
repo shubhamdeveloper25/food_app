@@ -5,24 +5,26 @@ import 'package:get/get.dart';
 import '../../auth/preferredSizeInAppBar.dart';
 import '../../textWithFont.dart';
 
-class FilterAppBar extends StatelessWidget with PreferredSizeWidget {
-  const FilterAppBar({
-    Key? key,
-  }) : super(key: key);
+class FilterAppBar extends StatelessWidget implements PreferredSizeWidget {
+  const FilterAppBar({Key? key}) : super(key: key);
+
   @override
   Size get preferredSize => Size.fromHeight(kToolbarHeight);
+
   @override
   Widget build(BuildContext context) {
     return AppBar(
-      bottom: PreferredSizeInAppBar(),
+      bottom: const PreferredSizeInAppBar(),
       elevation: 0,
       leading: GestureDetector(
         onTap: () => Get.back(),
-       child: Icon(
-        Icons.arrow_back_ios,
-        color: Get.isDarkMode ? Colors.white : Colors.black,
-        size: 20,
-      ),
+        child: Icon(
+          Icons.arrow_back_ios,
+          color: Get.isDarkMode
+              ? Colors.white
+              : Theme.of(context).iconTheme.color ?? Colors.black,
+          size: 20.sp,
+        ),
       ),
       centerTitle: true,
       title: TextWithFont().textWithRobotoFont(
@@ -31,7 +33,6 @@ class FilterAppBar extends StatelessWidget with PreferredSizeWidget {
         fontWeight: FontWeight.bold,
         color: Colors.black,
       ),
-      
     );
   }
 }

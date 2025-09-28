@@ -1,6 +1,6 @@
+import 'package:clip_shadowx/clip_shadowx.dart';
 import 'package:ecommerce_app/utils/theme.dart';
 import 'package:flutter/material.dart';
-import 'package:clip_shadow/clip_shadow.dart';
 
 class IndividualItem extends StatelessWidget {
   static const routeName = "/individualScreen";
@@ -61,7 +61,7 @@ class IndividualItem extends StatelessWidget {
                                 ),
                                                            Image.asset("assets/cart_white.png"),
 
-                                
+
                               ],
                             ),
                           ),
@@ -98,7 +98,7 @@ class IndividualItem extends StatelessWidget {
                                               horizontal: 20),
                                           child: Text(
                                             "Tandoori Chicken Pizza",
-                                        
+
                                           ),
                                         ),
                                         Padding(
@@ -244,29 +244,28 @@ class IndividualItem extends StatelessWidget {
                                               color: mainColor,
                                             ),
                                             child: DropdownButtonHideUnderline(
-                                              child: DropdownButton(
-                                                hint: Row(
-                                                  children: const [
-                                                    Text(
-                                                        "-Select the size of portion-"),
-                                                  ],
-                                                ),
-                                                value: "default",
-                                                onChanged: (_) {},
+                                              child: DropdownButton<String>(
+                                                hint: const Text("-Select the size of portion-"),
+                                                value: null, // allow null to show hint
+                                                onChanged: (value) {},
                                                 items: const [
                                                   DropdownMenuItem(
-                                                    child: Text(
-                                                        "-Select the size of portion-"),
-                                                    value: "default",
+                                                    value: "small",
+                                                    child: Text("Small"),
+                                                  ),
+                                                  DropdownMenuItem(
+                                                    value: "medium",
+                                                    child: Text("Medium"),
+                                                  ),
+                                                  DropdownMenuItem(
+                                                    value: "large",
+                                                    child: Text("Large"),
                                                   ),
                                                 ],
-                                                icon: Image.asset(
-                                                 
-                                                    "assets/dropdown.png",
-                                                  
-                                                ),
+                                                icon: Image.asset("assets/dropdown.png"),
                                               ),
                                             ),
+
                                           ),
                                         ),
                                         SizedBox(
@@ -305,7 +304,7 @@ class IndividualItem extends StatelessWidget {
                                                   ),
                                                 ],
                                                 icon: Image.asset(
-                                                 
+
                                                     "assets/dropdown.png",
                                                 ),
                                               ),
@@ -479,7 +478,7 @@ class IndividualItem extends StatelessWidget {
                                                                         .center,
                                                                 children: [
                                                                   Image.asset(
-                                                                 
+
                                                                         "assets/add_to_cart.png",
                                                                   ),
                                                                   Text(
@@ -534,10 +533,10 @@ class IndividualItem extends StatelessWidget {
                                   ),
                                   child: Align(
                                     alignment: Alignment.topRight,
-                                    child: ClipShadow(
+                                    child: ClipShadowX(
                                       clipper: CustomTriangle(),
-                                      boxShadow: [
-                                        BoxShadow(
+                                      shadows: [
+                                        Shadow(
                                           color: mainColor,
                                           offset: Offset(0, 5),
                                           blurRadius: 5,
@@ -548,14 +547,14 @@ class IndividualItem extends StatelessWidget {
                                         height: 60,
                                         color: Colors.white,
                                         child: Image.asset(
-                                       
-                                            "assets/fav_filled.png",
-                                          ),
+                                          "assets/fav_filled.png",
                                         ),
                                       ),
                                     ),
+
                                   ),
-                                
+                                  ),
+
                               ],
                             ),
                           ),
@@ -564,15 +563,17 @@ class IndividualItem extends StatelessWidget {
                     ),
                   ],
                 ),
-              
-              
+
+
             ]
           ),
-         
+
           )]
       ));
-    
+
   }
+
+  Widget? ClipShadowX({required CustomTriangle clipper, required List<Shadow> shadows, required Container child}) {}
 }
 
 class CustomTriangle extends CustomClipper<Path> {

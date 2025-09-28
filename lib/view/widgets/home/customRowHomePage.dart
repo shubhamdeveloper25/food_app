@@ -26,7 +26,7 @@ class CustomRowHomePage extends StatelessWidget {
         children: [
           TextWithFont().textWithRobotoFont(
             text: firstText,
-            color: Theme.of(context).textTheme.headline1!.color,
+            color: Theme.of(context).textTheme.displayLarge!.color,
             fontSize: 20,
             fontWeight: FontWeight.bold,
           ),

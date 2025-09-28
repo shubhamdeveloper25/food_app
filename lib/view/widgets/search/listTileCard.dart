@@ -27,7 +27,7 @@ class ListTileCard extends StatelessWidget {
           style: TextStyle(
               //                    fontSize: 15,
               fontWeight: FontWeight.w900,
-              color: Theme.of(context).textTheme.headline1!.color),
+              color: Theme.of(context).textTheme.displayLarge!.color),
         ),
         leading: CircleAvatar(
           radius: 25.0,
@@ -53,7 +53,7 @@ class ListTileCard extends StatelessWidget {
                 style: TextStyle(
                   color: Theme.of(context)
                       .textTheme
-                      .headline1!
+                      .displayLarge!
                       .color!
                       .withOpacity(.5),
                   fontSize: 12,

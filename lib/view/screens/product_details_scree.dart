@@ -145,7 +145,7 @@ class ProductDetailsScreen extends GetView<ProductDetailsController> {
                                                             color: Theme.of(
                                                                     context)
                                                                 .textTheme
-                                                                .headline1!
+                                                                .displayLarge!
                                                                 .color!,
                                                             fontSize: 12.sp,
                                                             text:

@@ -82,7 +82,7 @@ class ListViewItem extends StatelessWidget {
                       style: TextStyle(
                           fontSize: 18.sp,
                           fontWeight: FontWeight.w400,
-                          color: Theme.of(context).textTheme.headline1!.color),
+                          color: Theme.of(context).textTheme.displayLarge!.color),
                     ),
                     SizedBox(
                       height: 10.h,
@@ -124,7 +124,7 @@ class ListViewItem extends StatelessWidget {
                           '${cartData.quantity}',
                           style: TextStyle(
                               color:
-                                  Theme.of(context).textTheme.headline1!.color),
+                                  Theme.of(context).textTheme.displayLarge!.color),
                         ),
                         SizedBox(
                           width: 4.w,

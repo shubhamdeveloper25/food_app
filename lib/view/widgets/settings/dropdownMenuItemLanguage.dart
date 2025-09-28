@@ -18,14 +18,14 @@ class DropdownMenuItemLanguage extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return ListTile(
-     leading:   Icon(Icons.language,                color:Theme.of(context).textTheme.headline1!.color,
+     leading:   Icon(Icons.language,                color:Theme.of(context).textTheme.displayLarge!.color,
 ),
       
       title:  TextWithFont().textWithRobotoFont(
           text: 'Language'.tr,
           fontSize: 14.sp,
           fontWeight: FontWeight.normal,
-          color: Theme.of(context).textTheme.headline1!.color,
+          color: Theme.of(context).textTheme.displayLarge!.color,
         ),
 
       trailing:   Container(
@@ -35,7 +35,7 @@ class DropdownMenuItemLanguage extends StatelessWidget {
               iconSize: 20,
               icon: Icon(
                 Icons.arrow_drop_down,
-                color:Theme.of(context).textTheme.headline1!.color,
+                color:Theme.of(context).textTheme.displayLarge!.color,
               ),
               items: [
                 DropdownMenuItem(
@@ -44,7 +44,7 @@ class DropdownMenuItemLanguage extends StatelessWidget {
                     style:  TextStyle(
                       fontWeight: FontWeight.bold,
                       fontSize: 13,
-                      color: Theme.of(context).textTheme.headline1!.color,
+                      color: Theme.of(context).textTheme.displayLarge!.color,
                     ),
                   ),
                   value: ene,
@@ -55,7 +55,7 @@ class DropdownMenuItemLanguage extends StatelessWidget {
                     style:  TextStyle(
                       fontWeight: FontWeight.bold,
                       fontSize: 13,
-                      color:Theme.of(context).textTheme.headline1!.color,
+                      color:Theme.of(context).textTheme.displayLarge!.color,
                     ),
                   ),
                   value: ara,

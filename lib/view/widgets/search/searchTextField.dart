@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:flutter/material.dart' hide SearchController;
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:get/get.dart';
 
@@ -24,9 +24,9 @@ class SearchTextField extends StatelessWidget {
           searchController.viewSearchRestaurants(value);
         }
       }),
-          cursorColor: Theme.of(context).textTheme.headline1!.color,
+          cursorColor: Theme.of(context).textTheme.displayLarge!.color,
    style: TextStyle(
-        color: Theme.of(context).textTheme.headline1!.color,
+        color: Theme.of(context).textTheme.displayLarge!.color,
       ),
       decoration: InputDecoration(
         contentPadding: const EdgeInsets.fromLTRB(10.0, 15.0, 10.0, 15.0),

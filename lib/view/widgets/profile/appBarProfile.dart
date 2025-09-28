@@ -7,37 +7,41 @@ import '../../../utils/sharPreferenceUtils .dart';
 import '../../../utils/theme.dart';
 import '../textWithFont.dart';
 
-class AppBarProfile extends StatelessWidget with PreferredSizeWidget {
-  AppBarProfile({
-    Key? key,
-  }) : super(key: key);
+class AppBarProfile extends StatelessWidget implements PreferredSizeWidget {
+  AppBarProfile({Key? key}) : super(key: key);
+
+  @override
   Size get preferredSize => Size.fromHeight(kToolbarHeight);
+
   final settingController = Get.find<SettingsController>();
 
   @override
   Widget build(BuildContext context) {
     return AppBar(
       elevation: 0,
+      leading: IconButton(
+        onPressed: () => Get.back(),
+        icon: Icon(
+          Icons.arrow_back_ios,
+          size: 20.sp,
+          color: Theme.of(context).iconTheme.color ?? Colors.black,
+        ),
+      ),
       actions: [
         TextButton(
           onPressed: SharedPrefs.instance.getString('token') == null
               ? null
               : () {
-                  settingController.save();
-                },
+            settingController.save();
+          },
           child: TextWithFont().textWithRobotoFont(
-              color: mainColor,
-              fontSize: 18.sp,
-              text: 'Save'.tr,
-              fontWeight: FontWeight.normal),
-        )
-      ],
-      leading: IconButton(
-        onPressed: () => Get.back(),
-        icon: Icon(
-          Icons.arrow_back_ios,
+            color: mainColor,
+            fontSize: 18.sp,
+            text: 'Save'.tr,
+            fontWeight: FontWeight.normal,
+          ),
         ),
-      ),
+      ],
     );
   }
 }

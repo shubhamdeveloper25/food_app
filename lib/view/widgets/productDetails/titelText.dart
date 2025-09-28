@@ -14,7 +14,7 @@ final String title;
     return Padding(
       padding: EdgeInsets.symmetric(horizontal: 20),
       child: TextWithFont().textWithRalewayFont(
-          color: Theme.of(context).textTheme.headline1!.color!,
+          color: Theme.of(context).textTheme.displayLarge!.color!,
           fontSize: 20.sp,
           text: title,
           fontWeight: FontWeight.bold),

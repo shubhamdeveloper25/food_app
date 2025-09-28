@@ -1,5 +1,5 @@
 import 'package:ecommerce_app/view/widgets/search/listTileCard.dart';
-import 'package:flutter/material.dart';
+import 'package:flutter/material.dart' hide SearchController;
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:get/get.dart';
 

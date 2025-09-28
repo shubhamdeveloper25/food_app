@@ -1,14 +1,8 @@
-buildscript {
-    ext.kotlin_version = '1.6.10'
-    repositories {
-        google()
-        mavenCentral()
-    }
-
-    dependencies {
-        classpath 'com.android.tools.build:gradle:7.1.2'
-        classpath "org.jetbrains.kotlin:kotlin-gradle-plugin:$kotlin_version"
-    }
+plugins {
+    id "com.android.application" apply false
+    id "com.android.library" apply false
+    id "org.jetbrains.kotlin.android" apply false
+    id "dev.flutter.flutter-gradle-plugin" apply false
 }
 
 allprojects {
@@ -18,14 +12,15 @@ allprojects {
     }
 }
 
-rootProject.buildDir = '../build'
+rootProject.buildDir = "../build"
+
 subprojects {
     project.buildDir = "${rootProject.buildDir}/${project.name}"
-}
-subprojects {
-    project.evaluationDependsOn(':app')
+    project.evaluationDependsOn(":app")
 }
 
-task clean(type: Delete) {
-    delete rootProject.buildDir
+// ✅ Removed root-level afterEvaluate to fix "already evaluated" error
+
+tasks.register("clean", Delete) {
+    delete rootProject.layout.buildDirectory
 }

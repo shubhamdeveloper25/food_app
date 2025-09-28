@@ -47,7 +47,7 @@ class ListTileCard extends StatelessWidget {
                         Text('500Cal',
                             style: TextStyle(
                               fontSize: 12,
-                              color: Theme.of(context).textTheme.headline1!.color!.withOpacity(.6)
+                              color: Theme.of(context).textTheme.displayLarge!.color!.withOpacity(.6)
                             )),
                       ],
                     ),

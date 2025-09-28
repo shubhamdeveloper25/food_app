@@ -23,7 +23,7 @@ class WriteReviewScreen extends StatelessWidget {
         centerTitle: true,
         elevation: 0,
         title: TextWithFont().textWithRobotoFont(
-            color: Theme.of(context).textTheme.headline1!.color,
+            color: Theme.of(context).textTheme.displayLarge!.color,
             fontSize: 20.sp,
             text: 'Write Review',
             fontWeight: FontWeight.bold),
@@ -46,7 +46,7 @@ class WriteReviewScreen extends StatelessWidget {
               TextWithFont().textWithRobotoFont(
                   color: Theme.of(context)
                       .textTheme
-                      .headline1!
+                      .displayLarge!
                       .color!
                       .withOpacity(.6),
                   fontSize: 14.sp,
@@ -61,7 +61,7 @@ class WriteReviewScreen extends StatelessWidget {
                 height: 40.h,
               ),
               TextWithFont().textWithRobotoFont(
-                  color: Theme.of(context).textTheme.headline1!.color!,
+                  color: Theme.of(context).textTheme.displayLarge!.color!,
                   fontSize: 14.sp,
                   text: 'Write Your Review',
                   fontWeight: FontWeight.w600),

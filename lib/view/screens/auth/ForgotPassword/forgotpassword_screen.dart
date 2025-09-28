@@ -27,7 +27,7 @@ class ForgotPasswordScreen extends StatelessWidget {
           text: 'Reset Password',
           fontSize: 22.sp,
           fontWeight: FontWeight.w500,
-          color: Theme.of(context).textTheme.headline1!.color
+          color: Theme.of(context).textTheme.displayLarge!.color
         ),
         elevation: 0,
       ),
@@ -53,7 +53,7 @@ class ForgotPasswordScreen extends StatelessWidget {
                           "Please enter your email to recieve a link to create a new password via email",
                       fontSize: 14.sp,
                       fontWeight: FontWeight.w500,
-                      color: Theme.of(context).textTheme.headline1!.color!.withOpacity(.4),
+                      color: Theme.of(context).textTheme.displayLarge!.color!.withOpacity(.4),
                       textAlign: TextAlign.center),
 
                   SizedBox(

@@ -44,7 +44,7 @@ class RowWithText extends StatelessWidget {
                 textStyle: TextStyle(
                     fontSize: 14.sp,
                     fontWeight: FontWeight.w500,
-                    color: Theme.of(context).textTheme.headline1!.color),
+                    color: Theme.of(context).textTheme.displayLarge!.color),
               ),
               onChanged: (value) {
                 settingController.nameFromTextFild.value = value;

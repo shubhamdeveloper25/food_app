@@ -21,7 +21,7 @@ final String decoration;
           textStyle: TextStyle(
             fontSize: 16.sp,
             fontWeight: FontWeight.w500,
-            color: Theme.of(context).textTheme.headline1!.color!.withOpacity(.5),
+            color: Theme.of(context).textTheme.displayLarge!.color!.withOpacity(.5),
           ),
         ),
         trimMode: TrimMode.Line,

@@ -32,7 +32,7 @@ class RowWithoutSwitchPassword extends StatelessWidget {
         text: text,
         fontSize: 14.sp,
         fontWeight: FontWeight.normal,
-        color: Theme.of(context).textTheme.headline1!.color,
+        color: Theme.of(context).textTheme.displayLarge!.color,
       ),
 
       //  Icons.arrow_forward_ios_rounded

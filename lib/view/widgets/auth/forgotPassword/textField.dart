@@ -23,9 +23,9 @@ class TextFieldForget extends StatelessWidget {
         controller: emailController,
         // validator:
         validator: (value) => validator(value),
-              cursorColor: Theme.of(context).textTheme.headline1!.color,
+              cursorColor: Theme.of(context).textTheme.displayLarge!.color,
    style: TextStyle(
-        color: Theme.of(context).textTheme.headline1!.color,
+        color: Theme.of(context).textTheme.displayLarge!.color,
       ),
         decoration: InputDecoration(
           

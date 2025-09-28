@@ -21,7 +21,7 @@ class ButtomRow extends StatelessWidget {
           style: GoogleFonts.nunitoSans(
             textStyle: TextStyle(
               fontSize: 15.sp,
-              fontWeight: FontWeight.w300,color:Theme.of(context).textTheme.headline1!.color!, 
+              fontWeight: FontWeight.w300,color:Theme.of(context).textTheme.displayLarge!.color!,
             ),
           ),
         ),

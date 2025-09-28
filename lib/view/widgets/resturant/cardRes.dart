@@ -57,7 +57,7 @@ class CardRes extends StatelessWidget {
             Text('${restaurantMeal.calories}Cal',
                 style: TextStyle(
                   fontSize: 12,
-                  color: Theme.of(context).textTheme.headline1!.color
+                  color: Theme.of(context).textTheme.displayLarge!.color
                 )),
             SizedBox(
               width: 40.w,

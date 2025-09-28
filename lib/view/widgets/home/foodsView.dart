@@ -21,7 +21,7 @@ class FoodsView extends StatelessWidget {
         width: 160,
         decoration: BoxDecoration(
             borderRadius: BorderRadius.circular(10),
-            color: Theme.of(context).textTheme.headline4!.color,
+            color: Theme.of(context).textTheme.headlineMedium!.color,
             boxShadow: const [
               BoxShadow(
                 offset: Offset(0, 2),
@@ -57,7 +57,7 @@ class FoodsView extends StatelessWidget {
                     overflow: TextOverflow.ellipsis,
                     style: GoogleFonts.roboto(
                       textStyle: TextStyle(
-                        color: Theme.of(context).textTheme.headline1!.color,
+                        color: Theme.of(context).textTheme.displayLarge!.color,
                         fontSize: 16,
                         fontWeight: FontWeight.w800,
                       ),

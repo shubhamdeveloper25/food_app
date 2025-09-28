@@ -27,11 +27,11 @@ class AuthTextFromField extends StatelessWidget {
     return TextFormField(
       controller: controller,
       obscureText: obscureText,
-      cursorColor: Theme.of(context).textTheme.headline1!.color,
+      cursorColor: Theme.of(context).textTheme.displayLarge!.color,
       keyboardType: TextInputType.text,
       validator: (value) => validator(value),
       style: TextStyle(
-        color: Theme.of(context).textTheme.headline1!.color,
+        color: Theme.of(context).textTheme.displayLarge!.color,
       ),
       decoration: InputDecoration(
         contentPadding: const EdgeInsets.fromLTRB(10.0, 10.0, 10.0, 10.0),

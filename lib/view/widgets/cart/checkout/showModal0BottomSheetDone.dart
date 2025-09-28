@@ -64,7 +64,7 @@ Future<dynamic> ShowModalBottomSheetDone(BuildContext context) {
                 child: TextWithFont().textWithNunitoSansFont(
                   color: Theme.of(context)
                       .textTheme
-                      .headline1!
+                      .displayLarge!
                       .color!
                       .withOpacity(.6),
                   text:
@@ -101,7 +101,7 @@ Future<dynamic> ShowModalBottomSheetDone(BuildContext context) {
                     style: TextStyle(
                       color: Theme.of(context)
                           .textTheme
-                          .headline1!
+                          .displayLarge!
                           .color!
                           .withOpacity(.6),
                       fontWeight: FontWeight.bold,
